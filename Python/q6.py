@@ -28,12 +28,3 @@ for i in a:
     ht[j].insert(low,i)
 
 print(ht)   
-        
-        
-
-
-
-
-            
-
-print(ht)
